@@ -1,8 +1,6 @@
 # 👋 Hi, I'm Arthur Maeda (MaedaArthur)
 
-**Customer Success Coordinator at [VendeAI](https://github.com/VendeAI)** from Florianópolis 🇧🇷 — I build
-AI agents, support automation and internal tooling for the Brazilian payroll-deductible
-credit market.
+**Software engineer** at nexus.inc from San Francisco - California. 
 
 🎓 BSc Electrical Engineering at **UFSC** · 👨‍🏫 Teaching Assistant in Electronics · 🛠️ Contributing to **[PET EEL UFSC](https://github.com/PET-EEL-UFSC)**
 
